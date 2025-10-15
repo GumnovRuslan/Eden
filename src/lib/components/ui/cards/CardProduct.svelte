@@ -35,7 +35,9 @@
         <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
           <polygon points="15,8 50,8 50,30 35,56 0,56 0,35" fill="none" stroke="red" stroke-width="3"/>
         </svg>
-        <div class="absolute top-3 right-0 border-2 border-red-500 px-3 py-1 text-xs w-fit z-10 bg-white">sdfsdf</div>
+        <div class="absolute top-3 left-0 border-2 border-red-500 px-3 w-fit z-10 bg-white">
+          <span class="text-xs text-red-400">Description</span>
+        </div>
       </div>
 
       <div class="flex flex-1 justify-center items-center rounded-xl overflow-hidden">
