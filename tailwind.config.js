@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ["./src/**/*.{html,js,ts,jsx,tsx}"],
+  content: ["./src/**/*.{html,js,ts,jsx,tsx,svelte}"],
   theme: {
     extend: {
       // Кастомные цвета
@@ -34,6 +34,9 @@ module.exports = {
           blue: '#1e40af',
           purple: '#7c3aed',
           pink: '#db2777',
+        },
+        border: {
+          default: '#4a465e52'
         }
       },
 
