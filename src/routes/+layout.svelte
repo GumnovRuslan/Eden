@@ -8,28 +8,26 @@
 
 <div class="app">
 	<!-- <Header /> -->
-	<Loading/>
-	<main class="border-gray-500">
+	<!-- <Loading/> -->
+	<main class="flex flex-col flex-1 w-full border-gray-500">
 		{@render children()}
 	</main>
 </div>
 
 <style >
 	.app {
-		/* overflow: hidden; */
+		overflow: hidden;
 		display: flex;
 		flex-direction: column;
-		min-height: 100vh;
-		margin: 0 1rem;
-		border-left: 2px solid gray;
-		border-right: 2px solid gray;
+		/* width: 100vw; */
+		/* min-height: 100vh; */
 	}
 
 	main {
-		flex: 1;
-		display: flex;
-		flex-direction: column;
-		width: 100%;
-		box-sizing: border-box;
+
+		/* box-sizing: border-box; */
+		margin: 0 1rem;
+		border-left: 2px solid gray;
+		border-right: 2px solid gray;
 	}
 </style>

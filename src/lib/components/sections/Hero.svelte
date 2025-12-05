@@ -11,11 +11,14 @@
   }
 </script>
 
-<Ribbon text="+ Welcome"/>
-<SectionTitle position='center'><h2>About Us</h2></SectionTitle>
-<SectionTitle position='left'><h2>About Us</h2></SectionTitle>
-<div class="flex gap-5">
-  <CardProduct {data} size='default'/>
-  <CardProduct {data} size='long'/>
+<div class="flex flex-col gap-8">
+  <!-- <Ribbon text="+ Welcome"/> -->
+  <SectionTitle variant='center'><h2>About Us</h2></SectionTitle>
+  <SectionTitle variant='left'><h2>About Us</h2></SectionTitle>
+  <div class="flex gap-5">
+    <CardProduct {data} size='default'/>
+    <CardProduct {data} size='long'/>
+  </div>
 </div>
+
 
